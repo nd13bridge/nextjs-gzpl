@@ -25,7 +25,7 @@ Editar `lib/content.ts`: nombre comercial provisional, email (legal@gzpl.com es 
 
 La indexación está deshabilitada de forma explícita: metadatos `noindex, nofollow` en `app/layout.tsx`, cabecera HTTP `X-Robots-Tag` en `next.config.ts` y `Disallow: /` para todos los agentes en `app/robots.txt`. Estas reglas no dependen de `firm.preview`. Revisar las tres configuraciones cuando se decida abrir la web a buscadores. No se muestra un aviso de propuesta en la página. Noindex no restringe el acceso: para una revisión privada, activar protección de despliegue en Vercel.
 
-La fotografía es conceptual, generada con IA; no representa las instalaciones reales del despacho. Está en `public/images/architecture.png` y se entrega optimizada mediante next/image. Las fuentes Cormorant Garamond y Manrope se sirven localmente desde los paquetes @fontsource.
+La fotografía es conceptual, generada con IA; no representa las instalaciones reales del despacho. Está en `public/images/columnas-travertino.webp` y se entrega optimizada mediante next/image. Las fuentes Cormorant Garamond y Manrope se sirven localmente desde los paquetes @fontsource.
 
 ## Dirección visual
 

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import SiteFooter from './components/site-footer';
-import architecture from '@/public/images/architecture.png';
+import architecture from '@/public/images/columnas-travertino.webp';
 import { services } from '@/lib/services';
 import { portraits } from '@/lib/portraits';
 import { firm, professionals } from '@/lib/content';
