@@ -80,7 +80,7 @@ export default async function ServicePage({ params }: Props) {
               ))}
             </ul>
           </nav>
-          <Link className="service-back" href="/#especialidades">Volver</Link>
+          <Link className="service-back" href="/">Volver</Link>
         </div>
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }} />
