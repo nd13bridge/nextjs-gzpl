@@ -56,7 +56,6 @@ export default function Home() {
                 ))}
               </div>
               <div className="team-specialties" id="especialidades">
-                <h2 className="practice-title" id="servicios-heading">Especialidades</h2>
                 <div className="practice-content">
                   <AnimatedMatters matters={services.map(({ title, slug }) => ({ title, slug }))} label="Especialidades" />
                 </div>

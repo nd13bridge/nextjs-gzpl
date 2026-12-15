@@ -295,7 +295,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .service-back:hover { background: var(--gold); color: var(--surface); }
 
 .team-specialties { margin-top: clamp(64px, 8vw, 112px); scroll-margin-top: 15px; }
-.team-specialties .practice-content { max-width: 65ch; margin: 24px auto 0; }
+.team-specialties .practice-content { max-width: 65ch; margin: 0; }
 .firm-presentation .practice-content { max-width: 65ch; margin-top: 24px; }
 .firm-presentation .practice-content p + p { margin-top: 1em; }
 .service-faq-item + .service-faq-item { margin-top: 30px; }
@@ -305,3 +305,5 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .service-related li + li { margin-top: 10px; }
 .service-related a { color: var(--gold); font-size: 17px; }
 .profile-body .service-back { margin-top: 12px; }
+.firm-presentation .practice-overview { width: fit-content; }
+.firm-presentation .practice-title { text-align: left; }
