@@ -38,7 +38,7 @@ export default function Home() {
         <div className="practices">
           <section className="practice" id="equipo" aria-labelledby="equipo-heading">
             <div className="practice-overview">
-              <h2 className="practice-title" id="equipo-heading">Derecho inmobiliario y registral</h2>
+              <h2 className="practice-title" id="equipo-heading">Inmobiliario y registral</h2>
               <div className="team-grid">
                 {professionals.map((person) => (
                   <article className="team-member" key={person.id}>
@@ -48,11 +48,6 @@ export default function Home() {
                     </div>
                     <div>
                       <h3 className="team-member-name">{person.name}</h3>
-                      <div className="practice-content">
-                        <ul>
-                          {person.facts.map((fact) => <li key={fact}>{fact}</li>)}
-                        </ul>
-                      </div>
                     </div>
                   </article>
                 ))}

@@ -14,15 +14,9 @@ export const professionals = [
   {
     id: 'fernando',
     name: 'Fernando Portillo Laguna',
-    facts: [
-      'Colegiado n.º 8044 del Ilustre Colegio de la Abogacía de Alicante.',
-    ],
   },
   {
     id: 'emma',
     name: 'Emma Tania de la Gala Gallego',
-    facts: [
-      'Colegiada n.º 8017 del Ilustre Colegio de la Abogacía de Alicante.',
-    ],
   },
 ] as const;
