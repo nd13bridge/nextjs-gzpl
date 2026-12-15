@@ -7,6 +7,9 @@ import { firm, professionals } from '@/lib/content';
 import AnimatedMatters from './components/animated-matters';
 import BrandHeading from './components/brand-heading';
 import HeroContent from './components/hero-content';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = { title: firm.seoTitle, description: firm.description };
 
 export default function Home() {
   return (
@@ -33,6 +36,13 @@ export default function Home() {
           </HeroContent>
           <div className="hero-image">
             <Image src={architecture} alt="" fill priority sizes="(max-width: 700px) 100vw, 50vw" placeholder="blur" />
+          </div>
+        </section>
+        <section className="practice firm-presentation" aria-label="Presentación del despacho">
+          <div className="practice-overview">
+            <div className="practice-content">
+              {firm.presentation.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            </div>
           </div>
         </section>
         <div className="practices">

@@ -293,3 +293,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   text-decoration: none;
 }
 .service-back:hover { background: var(--gold); color: var(--surface); }
+
+.firm-presentation { border-top: 1px solid var(--rule); }
+.firm-presentation .practice-content { margin-top: 0; }
+.firm-presentation .practice-content p + p { margin-top: 1em; }
+.service-faq-item + .service-faq-item { margin-top: 30px; }
+.service-contact a { color: var(--gold); }
+.service-related { padding-block: clamp(32px, 4.5vw, 60px); border-top: 1px solid var(--rule); }
+.service-related ul { list-style: none; padding: 0; margin: 0; }
+.service-related li + li { margin-top: 10px; }
+.service-related a { color: var(--gold); font-size: 17px; }
+.profile-body .service-back { margin-top: 12px; }
