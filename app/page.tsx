@@ -36,29 +36,32 @@ export default function Home() {
           </div>
         </section>
         <div className="practices">
-          <section className="practice" id="equipo" aria-label="Equipo">
-            <div className="practice-overview team-grid">
-              {professionals.map((person) => (
-                <article className="team-member" key={person.id}>
-                  <div className="practice-portrait-frame">
-                    <Image className="practice-portrait" src={portraits[person.id].src} alt={portraits[person.id].alt}
-                      sizes="(max-width: 700px) 240px, 280px" placeholder="blur" />
-                  </div>
-                  <div>
-                    <h2 className="team-member-name">{person.name}</h2>
-                    <div className="practice-content">
-                      <ul>
-                        {person.facts.map((fact) => <li key={fact}>{fact}</li>)}
-                      </ul>
+          <section className="practice" id="equipo" aria-labelledby="equipo-heading">
+            <div className="practice-overview">
+              <h2 className="practice-title" id="equipo-heading">Derecho inmobiliario y registral</h2>
+              <div className="team-grid">
+                {professionals.map((person) => (
+                  <article className="team-member" key={person.id}>
+                    <div className="practice-portrait-frame">
+                      <Image className="practice-portrait" src={portraits[person.id].src} alt={portraits[person.id].alt}
+                        sizes="(max-width: 700px) 240px, 280px" placeholder="blur" />
                     </div>
-                  </div>
-                </article>
-              ))}
+                    <div>
+                      <h3 className="team-member-name">{person.name}</h3>
+                      <div className="practice-content">
+                        <ul>
+                          {person.facts.map((fact) => <li key={fact}>{fact}</li>)}
+                        </ul>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
             </div>
           </section>
           <section className="practice" id="especialidades" aria-labelledby="servicios-heading">
             <div className="practice-overview">
-              <h2 className="practice-title" id="servicios-heading">Derecho inmobiliario y registral</h2>
+              <h2 className="practice-title" id="servicios-heading">Especialidades</h2>
               <div className="practice-content">
                 <AnimatedMatters matters={services.map(({ title, slug }) => ({ title, slug }))} label="Especialidades" />
               </div>

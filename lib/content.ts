@@ -16,7 +16,6 @@ export const professionals = [
     name: 'Fernando Portillo Laguna',
     facts: [
       'Colegiado n.º 8044 del Ilustre Colegio de la Abogacía de Alicante.',
-      'Asesoramiento en compraventas, herencias e inscripciones registrales con seguridad jurídica.',
     ],
   },
   {
@@ -24,7 +23,6 @@ export const professionals = [
     name: 'Emma Tania de la Gala Gallego',
     facts: [
       'Colegiada n.º 8017 del Ilustre Colegio de la Abogacía de Alicante.',
-      'Defensa del patrimonio inmobiliario y resolución de incidencias ante el Registro de la Propiedad.',
     ],
   },
 ] as const;

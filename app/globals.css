@@ -255,6 +255,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(28px, 5vw, 72px); align-items: start; }
   .team-grid .team-member { grid-template-columns: 1fr; gap: 28px; margin-top: 0; }
   .team-grid .practice-portrait-frame { max-width: 280px; margin-inline: 0; }
+  .team-grid .team-member-name { font-size: clamp(20px, 2.6vw, 36px); white-space: nowrap; }
+  .team-grid { margin-top: 48px; }
 }
 .team-member-name { color: var(--heading); font-weight: 500; line-height: 1.2; letter-spacing: -.015em; text-wrap: balance; margin: 0 0 14px; font-size: clamp(32px, 4vw, 54px); }
 .team-member p, .service-intro p { max-width: 62ch; font-size: 18px; line-height: 1.65; }
@@ -276,7 +278,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 @media (max-width: 700px) {
   .team-member { grid-template-columns: 1fr; gap: 24px; }
   .team-member .practice-portrait-frame { max-width: 240px; margin-inline: auto; }
-  .team-member-name { text-align: center; }
+  .team-member-name { text-align: center; font-size: clamp(22px, 7vw, 32px); }
 }
 
 .service-back {
