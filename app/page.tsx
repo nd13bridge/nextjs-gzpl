@@ -38,13 +38,6 @@ export default function Home() {
             <Image src={architecture} alt="" fill priority sizes="(max-width: 700px) 100vw, 50vw" placeholder="blur" />
           </div>
         </section>
-        <section className="practice firm-presentation" aria-label="Presentación del despacho">
-          <div className="practice-overview">
-            <div className="practice-content">
-              {firm.presentation.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-            </div>
-          </div>
-        </section>
         <div className="practices">
           <section className="practice" id="equipo" aria-labelledby="equipo-heading">
             <div className="practice-overview">
@@ -62,13 +55,19 @@ export default function Home() {
                   </article>
                 ))}
               </div>
+              <div className="team-specialties" id="especialidades">
+                <h2 className="practice-title" id="servicios-heading">Especialidades</h2>
+                <div className="practice-content">
+                  <AnimatedMatters matters={services.map(({ title, slug }) => ({ title, slug }))} label="Especialidades" />
+                </div>
+              </div>
             </div>
           </section>
-          <section className="practice" id="especialidades" aria-labelledby="servicios-heading">
+          <section className="practice firm-presentation" id="despacho" aria-labelledby="despacho-heading">
             <div className="practice-overview">
-              <h2 className="practice-title" id="servicios-heading">Especialidades</h2>
+              <h2 className="practice-title" id="despacho-heading">El despacho</h2>
               <div className="practice-content">
-                <AnimatedMatters matters={services.map(({ title, slug }) => ({ title, slug }))} label="Especialidades" />
+                {firm.presentation.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               </div>
             </div>
           </section>

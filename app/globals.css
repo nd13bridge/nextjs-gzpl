@@ -294,8 +294,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 }
 .service-back:hover { background: var(--gold); color: var(--surface); }
 
-.firm-presentation { border-top: 1px solid var(--rule); }
-.firm-presentation .practice-content { margin-top: 0; }
+.team-specialties { margin-top: clamp(64px, 8vw, 112px); scroll-margin-top: 15px; }
+.team-specialties .practice-content { max-width: 65ch; margin: 24px auto 0; }
+.firm-presentation .practice-content { max-width: 65ch; margin-top: 24px; }
 .firm-presentation .practice-content p + p { margin-top: 1em; }
 .service-faq-item + .service-faq-item { margin-top: 30px; }
 .service-contact a { color: var(--gold); }
