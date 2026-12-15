@@ -7,3 +7,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Trabajo pendiente
+
+- Datos estructurados (`lib/schema.ts`): añadir en el `LegalService` del despacho la propiedad `sameAs` con los enlaces al perfil de Google Business Profile y a LinkedIn cuando el despacho los facilite. El nombre, la dirección y el teléfono del schema deben coincidir exactamente con los de Google Business Profile.

@@ -4,6 +4,7 @@ import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource/manrope/latin-400.css';
 import './globals.css';
 import { firm } from '@/lib/content';
+import { jsonLd, siteSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
   title: firm.name,
@@ -19,5 +20,12 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="es"><body>{children}</body></html>;
+  return (
+    <html lang="es">
+      <body>
+        {children}
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(siteSchema())} />
+      </body>
+    </html>
+  );
 }

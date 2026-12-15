@@ -6,6 +6,16 @@ export const firm = {
   secondaryName: 'Portillo',
   phone: '666 271 818',
   email: 'info@levanteabogados.com',
+  // Dirección pública de la web. Cambiarla aquí cuando se conecte el dominio definitivo.
+  url: 'https://nextjs-gzpl.vercel.app',
+  address: {
+    streetAddress: 'C/ La Nucia, 4, entresuelo 2-2',
+    postalCode: '03502',
+    locality: 'Benidorm',
+    region: 'Alicante',
+  },
+  // Horario propuesto; confirmar con el despacho.
+  openingHours: [['09:00', '14:00'], ['16:00', '19:00']],
   preview: true,
   seoTitle: 'Abogado registral e inmobiliario | Fernando Portillo Abogados',
   description: 'Despacho especializado en derecho registral e inmobiliario: Registro de la Propiedad, Catastro, georreferenciación, compraventas y juicios sobre fincas. Asuntos en toda España.',
@@ -22,9 +32,13 @@ export const professionals = [
   {
     id: 'fernando',
     name: 'Fernando Portillo Laguna',
+    jobTitle: 'Abogado',
+    barNumber: '8044',
   },
   {
     id: 'emma',
     name: 'Emma Tania de la Gala Gallego',
+    jobTitle: 'Abogada',
+    barNumber: '8017',
   },
 ] as const;

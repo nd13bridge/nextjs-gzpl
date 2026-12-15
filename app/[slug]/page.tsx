@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { firm } from '@/lib/content';
 import { services } from '@/lib/services';
+import { jsonLd, serviceSchema } from '@/lib/schema';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -26,15 +27,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ServicePage({ params }: Props) {
   const service = getService((await params).slug);
   const related = service.related.map((slug) => services.find((item) => item.slug === slug)).filter((item) => item !== undefined);
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: service.faqs.map(([question, answer]) => ({
-      '@type': 'Question',
-      name: question,
-      acceptedAnswer: { '@type': 'Answer', text: answer },
-    })),
-  };
 
   return (
     <>
@@ -83,7 +75,7 @@ export default async function ServicePage({ params }: Props) {
           <Link className="service-back" href="/">Volver</Link>
         </div>
       </main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(serviceSchema(service))} />
       <SiteFooter />
     </>
   );
