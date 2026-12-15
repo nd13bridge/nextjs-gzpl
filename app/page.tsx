@@ -37,7 +37,7 @@ export default function Home() {
         </section>
         <div className="practices">
           <section className="practice" id="equipo" aria-label="Equipo">
-            <div className="practice-overview">
+            <div className="practice-overview team-grid">
               {professionals.map((person) => (
                 <article className="team-member" key={person.id}>
                   <div className="practice-portrait-frame">
@@ -58,7 +58,7 @@ export default function Home() {
           </section>
           <section className="practice" id="especialidades" aria-labelledby="servicios-heading">
             <div className="practice-overview">
-              <h2 className="practice-title" id="servicios-heading">Especialidades</h2>
+              <h2 className="practice-title" id="servicios-heading">Derecho inmobiliario y registral</h2>
               <div className="practice-content">
                 <AnimatedMatters matters={services.map(({ title, slug }) => ({ title, slug }))} label="Especialidades" />
               </div>
