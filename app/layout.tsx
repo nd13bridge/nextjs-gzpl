@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import '@fontsource/cormorant-garamond/latin-400.css';
-import '@fontsource/cormorant-garamond/latin-500.css';
-import '@fontsource/manrope/latin-400.css';
 import './globals.css';
+import { sans, serif } from './fonts';
 import { firm } from '@/lib/content';
 import { jsonLd, siteSchema } from '@/lib/schema';
 
@@ -21,7 +19,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es">
+    <html lang="es" className={`${serif.variable} ${sans.variable}`}>
       <body>
         {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(siteSchema())} />

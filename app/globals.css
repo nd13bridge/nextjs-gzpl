@@ -6,8 +6,8 @@
   --muted: #c4bfb6;
   --tertiary: #d6d1c8;
   --rule: #494740;
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Manrope', Arial, sans-serif;
+  --serif: var(--font-serif), Georgia, serif;
+  --sans: var(--font-sans), Arial, sans-serif;
   --gutter: clamp(24px, 5.2vw, 88px);
 }
 * { box-sizing: border-box; }
