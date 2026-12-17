@@ -6,8 +6,8 @@ export const firm = {
   secondaryName: 'Laguna',
   phone: '666 271 818',
   email: 'info@portillolaguna.com',
-  // Dirección pública de la web. Cambiarla aquí cuando se conecte el dominio definitivo.
-  url: 'https://portillolaguna.vercel.app',
+  // Dirección pública de la web (dominio principal; portillolaguna.com y .es redirigen aquí).
+  url: 'https://www.portillolaguna.com',
   address: {
     streetAddress: 'C/ La Nucia, 4, entresuelo 2-2',
     postalCode: '03502',
