@@ -7,7 +7,7 @@ export const firm = {
   phone: '666 271 818',
   email: 'info@portillolaguna.com',
   // Dirección pública de la web. Cambiarla aquí cuando se conecte el dominio definitivo.
-  url: 'https://nextjs-gzpl.vercel.app',
+  url: 'https://portillolaguna.vercel.app',
   address: {
     streetAddress: 'C/ La Nucia, 4, entresuelo 2-2',
     postalCode: '03502',
