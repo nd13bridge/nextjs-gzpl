@@ -1,4 +1,4 @@
-// Textos de las especialidades. Fuente: documento de Fernando Portillo (dic. 2026), versión general.
+// Textos de las especialidades. Fuente: documento de Fernando Portillo Laguna (dic. 2026), versión general.
 export const services = [
   {
     slug: 'compraventas-reservas-y-arras',

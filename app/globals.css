@@ -61,7 +61,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   display: flex;
   justify-content: center;
   gap: .65em;
-  margin-top: .1em;
+  margin-top: .75em;
   font-size: .32em;
   letter-spacing: 0;
   color: var(--heading);
