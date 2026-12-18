@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import FirmLogo from '@/app/components/firm-logo';
 import SiteFooter from '@/app/components/site-footer';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -31,9 +30,6 @@ export default async function ServicePage({ params }: Props) {
   return (
     <>
       <a className="skip-link" href="#servicio">Saltar al servicio</a>
-      <header className="service-masthead">
-        <div className="brand-lockup"><FirmLogo /></div>
-      </header>
       <main id="servicio">
         <div className="profile-hero">
           <div className="service-intro">

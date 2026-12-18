@@ -2,6 +2,7 @@
 export const services = [
   {
     slug: 'compraventas-reservas-y-arras',
+    menuLabel: 'Compraventas',
     title: 'Compraventas, reservas y arras',
     seoTitle: 'Abogado compraventa de vivienda, arras y due diligence',
     description: 'Revisamos y redactamos contratos de reserva, arras y compraventa de viviendas, locales y parcelas. Due diligence registral y catastral antes de firmar, en toda España.',
@@ -21,6 +22,7 @@ export const services = [
   },
   {
     slug: 'reserva-de-dominio-condicion-resolutoria-y-opcion-de-compra',
+    menuLabel: 'Reserva dominio',
     title: 'Reserva de dominio, condición resolutoria y opción de compra',
     seoTitle: 'Condición resolutoria y opción de compra | Abogado inmobiliario',
     description: 'Compraventas con precio aplazado, reserva de dominio, condición resolutoria inscrita y opción de compra. Redacción, inscripción, cancelación y reclamación por impago.',
@@ -40,6 +42,7 @@ export const services = [
   },
   {
     slug: 'arrendamientos-y-contratos-atipicos',
+    menuLabel: 'Arrendamientos',
     title: 'Arrendamientos de vivienda, locales y contratos atípicos',
     seoTitle: 'Abogado arrendamientos de vivienda y locales | Desahucios',
     description: 'Contratos de alquiler de vivienda, temporada y local de negocio, traspasos, desahucios y contratos atípicos complejos, para propietarios e inquilinos.',
@@ -59,6 +62,7 @@ export const services = [
   },
   {
     slug: 'cabidas-linderos-y-georreferenciacion',
+    menuLabel: 'Lindes',
     title: 'Cabidas, linderos y georreferenciación',
     seoTitle: 'Rectificar superficie de finca y art. 199 LH | Abogado registral',
     description: 'Rectificación de cabida y linderos, georreferenciación e inscripción gráfica en el Registro (art. 199 LH), exceso de cabida y conflictos con colindantes. Fincas de toda España.',
@@ -78,6 +82,7 @@ export const services = [
   },
   {
     slug: 'obra-nueva-segregaciones-y-agrupaciones',
+    menuLabel: 'Obra nueva',
     title: 'Obra nueva, segregaciones y agrupaciones',
     seoTitle: 'Obra nueva, segregación y división horizontal | Abogado registral',
     description: 'Declaración de obra nueva y por antigüedad, segregación, agrupación, división horizontal e inmatriculación de fincas. Viabilidad urbanística y registral antes de empezar.',
@@ -97,6 +102,7 @@ export const services = [
   },
   {
     slug: 'recursos-registro-y-catastro',
+    menuLabel: 'Recursos',
     title: 'Recursos ante el Registro y el Catastro',
     seoTitle: 'Recurso contra calificación registral y Catastro | Abogado',
     description: 'Recursos contra la calificación negativa del registrador ante la DGSJFP, calificación sustitutoria y recursos y reclamaciones ante el Catastro y el TEAR. Para fincas de toda España.',
@@ -116,6 +122,7 @@ export const services = [
   },
   {
     slug: 'juicios-sobre-fincas',
+    menuLabel: 'Juicios',
     title: 'Juicios sobre fincas',
     seoTitle: 'Abogado juicios sobre fincas, lindes y usucapión',
     description: 'Acción declarativa de dominio, reivindicatoria, deslinde, usucapión, servidumbres y rectificación del Registro. Pleitos sobre fincas en toda España, con base técnica y registral.',

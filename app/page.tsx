@@ -62,14 +62,6 @@ export default function Home() {
               </div>
             </div>
           </section>
-          <section className="practice firm-presentation" id="despacho" aria-labelledby="despacho-heading">
-            <div className="practice-overview">
-              <h2 className="practice-title" id="despacho-heading">El despacho</h2>
-              <div className="practice-content">
-                {firm.presentation.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-              </div>
-            </div>
-          </section>
         </div>
       </main>
       <SiteFooter />
