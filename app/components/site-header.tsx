@@ -9,7 +9,7 @@ import { services } from '@/lib/services';
 
 const pages = [
   { href: '/el-despacho', label: 'El despacho' },
-  { href: '/contacto', label: 'Contacto' },
+  { href: '/contacto', label: 'Contacto', cta: true },
 ];
 
 export default function SiteHeader() {
@@ -62,6 +62,22 @@ export default function SiteHeader() {
       document.removeEventListener('pointerdown', onPointer);
     };
   }, [specialtiesOpen, menuOpen]);
+
+  // Menú móvil a pantalla completa: bloquea el scroll de la página mientras está abierto
+  // y se cierra si la ventana pasa a tamaño de escritorio.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const root = document.documentElement;
+    const previous = root.style.overflow;
+    root.style.overflow = 'hidden';
+    const desktop = window.matchMedia('(min-width: 761px)');
+    const onChange = (event: MediaQueryListEvent) => { if (event.matches) setMenuOpen(false); };
+    desktop.addEventListener('change', onChange);
+    return () => {
+      root.style.overflow = previous;
+      desktop.removeEventListener('change', onChange);
+    };
+  }, [menuOpen]);
 
   const hidden = isHome && !pastHero;
   const isSpecialty = services.some(({ slug }) => pathname === `/${slug}`);
@@ -137,9 +153,9 @@ export default function SiteHeader() {
                 ))}
               </ul>
             </li>
-            {pages.map(({ href, label }) => (
-              <li key={href}>
-                <Link className="site-nav-link" href={href} aria-current={pathname === href ? 'page' : undefined}>{label}</Link>
+            {pages.map(({ href, label, cta }) => (
+              <li key={href} className={cta ? 'site-nav-cta-item' : undefined}>
+                <Link className={cta ? 'site-nav-cta' : 'site-nav-link'} href={href} aria-current={pathname === href ? 'page' : undefined}>{label}</Link>
               </li>
             ))}
           </ul>

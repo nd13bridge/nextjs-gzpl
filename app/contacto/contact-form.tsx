@@ -41,7 +41,7 @@ export default function ContactForm() {
           <strong>Protección de datos.</strong> Responsable: {firm.name}. Finalidad: atender su consulta. Legitimación: su consentimiento.
           No se cederán datos a terceros salvo obligación legal; el envío se gestiona a través de un proveedor de correo.
           Puede ejercer sus derechos de acceso, rectificación, supresión y demás escribiendo a {firm.email}.
-          Más información en el <Link href="/aviso-legal">aviso legal</Link>.
+          Más información en la <Link href="/politica-de-privacidad">política de privacidad</Link>.
         </p>
         <label className="contact-check">
           <input type="checkbox" name="privacy" required />

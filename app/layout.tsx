@@ -4,6 +4,7 @@ import { sans, serif } from './fonts';
 import { firm } from '@/lib/content';
 import { jsonLd, siteSchema } from '@/lib/schema';
 import SiteHeader from './components/site-header';
+import ConsentManager from './components/consent/consent-manager';
 
 export const metadata: Metadata = {
   title: firm.name,
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(siteSchema())} />
+        <ConsentManager />
       </body>
     </html>
   );

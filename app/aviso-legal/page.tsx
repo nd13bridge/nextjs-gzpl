@@ -49,7 +49,7 @@ export default function LegalNotice() {
 
       <section aria-labelledby="privacidad">
         <h2 id="privacidad">6. Datos personales y cookies</h2>
-        <p>Este aviso no sustituye a la información de protección de datos. Antes de habilitar la recogida de datos personales, el despacho deberá facilitar la información correspondiente sobre responsable, finalidades, base jurídica, conservación, destinatarios y ejercicio de derechos. El uso de cookies o tecnologías similares deberá revisarse e informarse según su configuración efectiva.</p>
+        <p>El tratamiento de los datos personales se explica en la <Link href="/politica-de-privacidad">política de privacidad</Link> y el uso de cookies, en la <Link href="/politica-de-cookies">política de cookies</Link>.</p>
       </section>
 
       <section aria-labelledby="legislacion">

@@ -17,8 +17,6 @@ export const services = [
       ['¿Qué diferencia hay entre arras penitenciales y confirmatorias?', 'Con las arras penitenciales cualquiera de las partes puede desistir de la compraventa: el comprador perdiendo la señal y el vendedor devolviéndola duplicada. Con las confirmatorias la señal es un anticipo del precio y, si una parte incumple, la otra puede exigir el cumplimiento o la resolución con indemnización. Por eso es importante revisar la redacción antes de firmar.'],
       ['¿Necesito abogado si ya tengo una inmobiliaria y un notario?', 'La inmobiliaria intermedia y el notario controla la legalidad de la escritura, pero ninguno de los dos defiende en exclusiva sus intereses. El abogado revisa el contrato previo, negocia sus condiciones y comprueba la situación registral, catastral y urbanística en su favor.'],
     ],
-    contactLead: 'Esté donde esté la suya, podemos estudiarla:',
-    related: ['reserva-de-dominio-condicion-resolutoria-y-opcion-de-compra', 'cabidas-linderos-y-georreferenciacion', 'juicios-sobre-fincas'],
   },
   {
     slug: 'reserva-de-dominio-condicion-resolutoria-y-opcion-de-compra',
@@ -37,8 +35,6 @@ export const services = [
       ['¿Qué pasa si el comprador deja de pagar el precio aplazado?', 'Si se pactó una condición resolutoria, el vendedor puede requerir de resolución al comprador y recuperar la finca, con la restitución de cantidades que proceda según el contrato. Si no se pactó ninguna garantía, normalmente solo cabe reclamar judicialmente el precio pendiente o la resolución del contrato.'],
       ['¿Cómo se cancela una condición resolutoria ya pagada?', 'Lo habitual es una escritura en la que el vendedor reconoce haber cobrado. Si no colabora, existen vías notariales, registrales y judiciales para cancelarla, que estudiamos según el tiempo transcurrido y las circunstancias.'],
     ],
-    contactLead: 'Esté donde esté la suya, podemos estudiarla:',
-    related: ['compraventas-reservas-y-arras', 'arrendamientos-y-contratos-atipicos', 'juicios-sobre-fincas'],
   },
   {
     slug: 'arrendamientos-y-contratos-atipicos',
@@ -57,8 +53,6 @@ export const services = [
       ['¿Cuánto tarda un desahucio por impago?', 'Depende de la carga del juzgado, de si el inquilino se opone y de si concurren circunstancias de vulnerabilidad que obliguen a intervenir a los servicios sociales. Le informamos al inicio de los plazos realistas en el partido judicial que corresponda.'],
       ['¿Puedo alquilar mi vivienda por temporadas a turistas?', 'El alquiler a turistas por días o semanas tiene una regulación autonómica y municipal propia, distinta del alquiler de temporada, y en muchos edificios puede estar limitado por los estatutos de la comunidad. Conviene revisarlo antes de anunciar la vivienda.'],
     ],
-    contactLead: 'Si quiere que estudiemos la suya,',
-    related: ['reserva-de-dominio-condicion-resolutoria-y-opcion-de-compra', 'juicios-sobre-fincas'],
   },
   {
     slug: 'cabidas-linderos-y-georreferenciacion',
@@ -77,8 +71,6 @@ export const services = [
       ['Mi finca mide más de lo que dice la escritura, ¿puedo inscribir el exceso?', 'Sí, en muchos casos. La vía depende de cuánto mayor sea la superficie, de cómo se describió la finca en su origen y de la posición de los colindantes. No existe un porcentaje fijo que lo impida: lo decisivo es que no haya dudas fundadas de que se trata de la misma finca y no de terreno ajeno.'],
       ['He recibido una notificación del Registro por el expediente de un vecino, ¿qué hago?', 'Revise el plano que acompaña a la notificación y compárelo con su finca dentro del plazo concedido. Si invade su propiedad, puede oponerse aportando sus títulos y, si es posible, un informe técnico. Le ayudamos a valorarlo y a redactar el escrito, aunque la finca esté lejos de nuestro despacho.'],
     ],
-    contactLead: 'Esté donde esté la suya, podemos estudiarla:',
-    related: ['recursos-registro-y-catastro', 'obra-nueva-segregaciones-y-agrupaciones', 'juicios-sobre-fincas'],
   },
   {
     slug: 'obra-nueva-segregaciones-y-agrupaciones',
@@ -97,8 +89,6 @@ export const services = [
       ['Mi casa es antigua y no consta en la escritura, ¿puedo inscribirla?', 'Normalmente sí, mediante una declaración de obra nueva por antigüedad con certificado técnico que acredite la fecha de terminación, siempre que la edificación no esté en un suelo en el que la ley impida la prescripción de la infracción urbanística. Lo comprobamos antes de iniciar el trámite.'],
       ['¿Puedo dividir mi parcela para vender una parte?', 'Depende de la clasificación del suelo, de la parcela mínima y de si la división es compatible con el planeamiento. Hay que obtener la licencia o la declaración de innecesariedad del Ayuntamiento antes de otorgar la escritura.'],
     ],
-    contactLead: 'Esté donde esté la suya, podemos estudiarla:',
-    related: ['cabidas-linderos-y-georreferenciacion', 'recursos-registro-y-catastro', 'compraventas-reservas-y-arras'],
   },
   {
     slug: 'recursos-registro-y-catastro',
@@ -117,8 +107,6 @@ export const services = [
       ['¿Qué plazo tengo para recurrir una calificación negativa del registrador?', 'El recurso ante la Dirección General debe interponerse en el plazo de un mes desde la notificación de la calificación. Conviene consultarlo cuanto antes, porque en ese tiempo hay que decidir entre subsanar, pedir calificación sustitutoria o recurrir.'],
       ['El Catastro atribuye parte de mi finca a un vecino, ¿cómo lo corrijo?', 'Puede solicitarse la subsanación de la discrepancia aportando títulos y un informe técnico, o recurrir la resolución catastral que la originó si todavía está en plazo. Si el vecino no está conforme, a veces hay que acudir antes al Registro o a los tribunales.'],
     ],
-    contactLead: 'Esté donde esté la suya, podemos estudiarla:',
-    related: ['cabidas-linderos-y-georreferenciacion', 'obra-nueva-segregaciones-y-agrupaciones', 'juicios-sobre-fincas'],
   },
   {
     slug: 'juicios-sobre-fincas',
@@ -137,7 +125,5 @@ export const services = [
       ['Mi vecino ha puesto la valla dentro de mi finca, ¿qué puedo hacer?', 'Primero conviene acreditar con un informe técnico dónde está el lindero según los títulos, el Registro y el Catastro. Con esa base se puede requerir al vecino y, si no rectifica, ejercitar la acción reivindicatoria o de deslinde, o la tutela de la posesión si la ocupación es reciente.'],
       ['¿Cuánto tiempo hace falta para adquirir una finca por usucapión?', 'El Código Civil distingue la usucapión ordinaria, con justo título y buena fe, que exige diez años entre presentes o veinte entre ausentes, y la extraordinaria, sin título ni buena fe, que exige treinta años de posesión. Cada caso requiere estudiar cómo se ha poseído y qué prueba existe.'],
     ],
-    contactLead: 'Esté donde esté la suya, podemos estudiarla:',
-    related: ['cabidas-linderos-y-georreferenciacion', 'recursos-registro-y-catastro', 'compraventas-reservas-y-arras'],
   },
 ] as const;
