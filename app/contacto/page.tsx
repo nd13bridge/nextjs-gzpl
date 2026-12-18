@@ -25,6 +25,10 @@ export default function ContactPage() {
           </div>
         </div>
         <div className="contact-layout">
+          <section className="contact-form-section" aria-labelledby="contact-form-heading">
+            <h2 id="contact-form-heading">Envíenos un mensaje</h2>
+            <ContactForm />
+          </section>
           <section className="contact-details" aria-labelledby="contact-details-heading">
             <h2 id="contact-details-heading">Datos de contacto</h2>
             <dl>
@@ -37,10 +41,6 @@ export default function ContactPage() {
               <dt>Horario</dt>
               <dd>Lunes a viernes, {hours}</dd>
             </dl>
-          </section>
-          <section className="contact-form-section" aria-labelledby="contact-form-heading">
-            <h2 id="contact-form-heading">Envíenos un mensaje</h2>
-            <ContactForm />
           </section>
         </div>
       </main>

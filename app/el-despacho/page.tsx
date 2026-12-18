@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import SiteFooter from '@/app/components/site-footer';
 import { firm } from '@/lib/content';
 
@@ -24,12 +23,6 @@ export default function FirmPage() {
         <div className="profile-body">
           <section>
             {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-          </section>
-          <section className="service-contact">
-            <p>
-              Si quiere que estudiemos su caso, <Link href="/contacto">escríbanos desde la página de contacto</Link> o llámenos al{' '}
-              <a href={`tel:+34${firm.phone.replaceAll(' ', '')}`}>(+34) {firm.phone}</a>.
-            </p>
           </section>
         </div>
       </main>
