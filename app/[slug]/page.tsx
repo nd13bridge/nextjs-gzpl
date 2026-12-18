@@ -68,7 +68,6 @@ export default async function ServicePage({ params }: Props) {
               ))}
             </ul>
           </nav>
-          <Link className="service-back" href="/">Volver</Link>
         </div>
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(serviceSchema(service))} />
